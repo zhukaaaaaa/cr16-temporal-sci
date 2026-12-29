@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 238" width="960" height="238">
+<rect width="100%" height="100%" fill="#f6f9fb"/>
+<text x="26" y="35" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142c43">One coded exposure to 16 reconstructed frames</text>
+<rect x="23" y="61" width="206" height="108" rx="8" fill="#e1efef"/>
+<text x="126" y="91" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00796e">Baseline</text>
+<text x="126" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">Repeat y / Σφ</text>
+<text x="126" y="144" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">16 frames</text>
+<text x="244" y="122" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#496579">→</text>
+<rect x="259" y="61" width="206" height="108" rx="8" fill="#e1efef"/>
+<text x="362" y="91" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00796e">3D CNN</text>
+<text x="362" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">Stack baseline + masks</text>
+<text x="362" y="144" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">3 residual blocks</text>
+<text x="480" y="122" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#496579">→</text>
+<rect x="495" y="61" width="206" height="108" rx="8" fill="#e1efef"/>
+<text x="598" y="91" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00796e">Projection</text>
+<text x="598" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">Remove component</text>
+<text x="598" y="144" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">along the mask vector</text>
+<text x="716" y="122" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#496579">→</text>
+<rect x="731" y="61" width="206" height="108" rx="8" fill="#e1efef"/>
+<text x="834" y="91" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00796e">Reconstruction</text>
+<text x="834" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">Add correction</text>
+<text x="834" y="144" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#142c43">to the baseline</text>
+<text x="26" y="210" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#496579">Consistency check   /   Reapplying the masks to the output should recover the input measurement.</text>
+</svg>
